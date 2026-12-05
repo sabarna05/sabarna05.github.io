@@ -1,0 +1,126 @@
+{
+  "site": {
+    "url": "https://sabarna05.github.io/",
+    "title": "Sabarna Karmakar | Graphic Designer, Writer & Independent Creator",
+    "description": "Official personal hub of Sabarna Karmakar — Graphic Designer, Writer and Independent Creator exploring branding, editorial design, books and Android apps."
+  },
+  "profile": {
+    "name": "Sabarna Karmakar",
+    "jobTitle": "Graphic Designer",
+    "identityLine": "Graphic Designer, Writer and Independent Creator",
+    "tagline": "Designer. Writer. Artist. Explorer.",
+    "description": "Creative mind across design, literature and technology.",
+    "schemaDescription": "Sabarna Karmakar is a multidisciplinary creative working across graphic design, visual communication, literature, storytelling and digital technology. His primary creative focus lies in graphic design, particularly branding, visual identity and editorial design, alongside hyper-realistic graphite and charcoal pencil portraiture shared under @sabo_draws. His published books include A House with a Roof and The Six Seasons of Silence, and his independent software projects include Super Mario All-Stars for Android.",
+    "primaryDiscipline": "Graphic Design",
+    "interests": [
+      "Graphic design",
+      "Branding",
+      "Visual identity",
+      "Editorial design",
+      "Visual storytelling",
+      "Creative writing",
+      "Fiction",
+      "Literature",
+      "Software experimentation",
+      "Hyper-realistic Pencil Portraiture",
+      "Graphite & Charcoal Art",
+      "Fine Art"
+    ],
+    "avatar": {
+      "src": "./assets/sabarna-karmakar.jpeg",
+      "alt": "Portrait photograph of Sabarna Karmakar, graphic designer, writer, and independent creator",
+      "width": 88,
+      "height": 88
+    }
+  },
+  "navigation": {
+    "aboutButtonLabel": "About"
+  },
+  "sections": {
+    "aboutHeading": "About Sabarna Karmakar"
+  },
+  "creativeSpaceLinks": [
+    {
+      "id": "behance",
+      "title": "Behance",
+      "url": "https://www.behance.net/sabarnakarmakar",
+      "icon": "behance"
+    },
+    {
+      "id": "instagram-art",
+      "title": "Instagram",
+      "url": "https://www.instagram.com/sabo_draws/",
+      "icon": "instagram"
+    },
+    {
+      "id": "linkedin",
+      "title": "LinkedIn",
+      "url": "https://www.linkedin.com/in/sabarnakarmakar/",
+      "icon": "linkedin"
+    },
+    {
+      "id": "amazon",
+      "title": "Amazon Author Central",
+      "url": "https://www.amazon.com/author/sabo",
+      "icon": "amazon"
+    },
+    {
+      "id": "goodreads",
+      "title": "Goodreads",
+      "url": "https://www.goodreads.com/sabarna_karmakar",
+      "icon": "goodreads"
+    },
+    {
+      "id": "github",
+      "title": "GitHub",
+      "url": "https://github.com/sabarna05",
+      "icon": "github"
+    }
+  ],
+  "publications": [
+    {
+      "id": "book-a-house-with-a-roof",
+      "title": "A House with a Roof",
+      "url": "https://www.goodreads.com/book/show/266687931-a-house-with-a-roof"
+    },
+    {
+      "id": "book-the-six-seasons-of-silence",
+      "title": "The Six Seasons of Silence",
+      "url": "https://www.goodreads.com/book/show/266883821-the-six-seasons-of-silence"
+    }
+  ],
+  "creativeWorks": [
+    {
+      "id": "project-super-mario-all-stars",
+      "type": "SoftwareApplication",
+      "title": "Super Mario All-Stars",
+      "operatingSystem": "Android",
+      "applicationCategory": "GameApplication",
+      "url": "https://sabarna05.github.io/mario-website/"
+    },
+    {
+      "id": "creative-work-graphic-design",
+      "type": "CreativeWork",
+      "title": "Graphic Design & Visual Identity Portfolio",
+      "url": "https://www.behance.net/sabarnakarmakar"
+    },
+    {
+      "id": "sabo-draws-portraits",
+      "type": "VisualArtwork",
+      "title": "Hyper-Realistic Pencil Portraiture (@sabo_draws)",
+      "url": "https://www.instagram.com/sabo_draws/"
+    }
+  ],
+  "about": {
+    "intro": "Creative mind across design, literature and technology.",
+    "biography": [
+      "Sabarna Karmakar is a multidisciplinary creative working across graphic design, visual communication, literature, storytelling and digital technology. With a strong interest in visual expression and independent creative exploration, he approaches each discipline as an opportunity to communicate ideas, build experiences and create meaningful work.",
+      "His primary creative focus lies in graphic design, particularly branding, visual identity, editorial design, typography and digital graphics. He is interested in the relationship between visual language and storytelling, exploring how composition, imagery, typography and design principles can shape a distinct identity and communicate ideas effectively.",
+      "Alongside digital design, Sabarna is a hyper-realistic graphite and charcoal pencil portrait artist, creating detailed fine art and commissioned portraits shared on Instagram under @sabo_draws.",
+      "Beyond visual design, Sabarna has a deep interest in literature and creative writing. His literary pursuits include fiction, imaginative storytelling and independent publishing, reflecting an appreciation for narrative, atmosphere and the art of written expression. His published books include A House with a Roof and The Six Seasons of Silence, exploring themes and ideas that extend beyond the boundaries of visual communication.",
+      "His interests also extend into technology and software experimentation. He explores independent digital projects, Android applications and interactive experiences, bringing together problem-solving, design thinking and technical curiosity. His personal projects include the development of Android applications and independent gaming-related projects, including Super Mario All-Stars.",
+      "Rather than defining creativity through a single profession or medium, Sabarna considers it an evolving practice shaped by observation, experimentation and continuous learning. His work reflects an ongoing interest in connecting design, storytelling and technology through different forms of creative expression.",
+      "This website serves as a central collection of Sabarna Karmakar's creative work, official online profiles, published writing and independent digital projects."
+    ]
+  }
+}
